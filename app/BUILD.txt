@@ -1,1 +1,1 @@
-Built from DataWhisperers2/gymcrewbuddies-web commit a0fcec46ee449526abcc8f51d0748831d0d7bfa1 (Wide screens get the iPad layout; ⌘↩ finishes) on 2026-12-13 21:10 PST.
+Built from DataWhisperers2/gymcrewbuddies-web commit 89f9ed1cc3c134bfa7c5e06094cf6e36080d4fdd (Invite code on sign-up, same as iOS) on 2026-12-13 21:57 PST.
