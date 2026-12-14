@@ -1,0 +1,1 @@
+Built from DataWhisperers2/gymcrewbuddies-web commit 1eb0195cffac7ebf7ab744030f2847700348a64b (Export and delete account, leave crews properly, same set checks as iOS) on 2026-12-13 19:36 PST.
