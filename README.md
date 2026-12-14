@@ -1,6 +1,6 @@
 # GymCrewBuddies for the web: website
 
-Public site for the GymCrewBuddies **web app**, served with GitHub Pages from the `main` branch. The iPhone app has its own site, [gymcrewbuddies-site](https://github.com/DataWhisperers2/gymcrewbuddies-site).
+Public site for the GymCrewBuddies **web app**, served with GitHub Pages from the `main` branch at https://datawhisperers2.github.io/gymcrewbuddies-web-site/ (the app is at [`/app/`](https://datawhisperers2.github.io/gymcrewbuddies-web-site/app/)). The iPhone app has its own site, [gymcrewbuddies-site](https://github.com/DataWhisperers2/gymcrewbuddies-site).
 
 - `index.html`: home page (features, screenshots, how to join a crew)
 - `privacy.html`: privacy policy for the web app
