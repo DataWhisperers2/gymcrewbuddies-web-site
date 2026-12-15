@@ -1,1 +1,1 @@
-Built from DataWhisperers2/gymcrewbuddies-web commit 89f9ed1cc3c134bfa7c5e06094cf6e36080d4fdd (Invite code on sign-up, same as iOS) on 2026-12-13 21:57 PST.
+Built from DataWhisperers2/gymcrewbuddies-web commit 8cba06afaaae055e58b5793aca184e7440b568ea (Docs: fill in the last template mentions) on 2026-12-14 20:38 PST.
