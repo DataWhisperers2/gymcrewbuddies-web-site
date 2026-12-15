@@ -1,1 +1,1 @@
-Built from DataWhisperers2/gymcrewbuddies-web commit 8cba06afaaae055e58b5793aca184e7440b568ea (Docs: fill in the last template mentions) on 2026-12-14 20:38 PST.
+Built from DataWhisperers2/gymcrewbuddies-web commit 39d96f123de7d9a1c5cc48586e5582c392d9fb7a (Fix the template editor asking to discard when you add an exercise) on 2026-12-14 20:46 PST.
