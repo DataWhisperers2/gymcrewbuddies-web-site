@@ -1,1 +1,1 @@
-Built from DataWhisperers2/gymcrewbuddies-web commit 39d96f123de7d9a1c5cc48586e5582c392d9fb7a (Fix the template editor asking to discard when you add an exercise) on 2026-12-14 20:46 PST.
+Built from DataWhisperers2/gymcrewbuddies-web commit a1af4ee0c45bfc11f94674777c0dec1f2cf0ab3d (Fix menus cut off by their card, and other things you couldn't see) on 2026-12-14 21:38 PST.
