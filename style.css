@@ -98,6 +98,13 @@ h1 .grad {
   .site-header nav { gap: 14px; }
 }
 
+/* Phones: the name on one line and the links under it, rather than squeezed beside it. */
+@media (max-width: 620px) {
+  .site-header .wrap { height: auto; flex-wrap: wrap; gap: 6px 16px; padding-top: 10px; padding-bottom: 10px; }
+  .site-header nav { flex-wrap: wrap; gap: 4px 18px; width: 100%; }
+  .site-header nav a { white-space: nowrap; padding: 2px 0; }
+}
+
 /* Sections */
 section.block { padding: 64px 0; border-top: 1px solid var(--line); }
 h2 { font-size: clamp(28px, 4vw, 38px); letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 12px; }
