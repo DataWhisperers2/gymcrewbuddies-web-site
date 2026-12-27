@@ -1,1 +1,1 @@
-Built from DataWhisperers2/gymcrewbuddies-web commit a1af4ee0c45bfc11f94674777c0dec1f2cf0ab3d (Fix menus cut off by their card, and other things you couldn't see) on 2026-12-14 21:38 PST.
+Built from DataWhisperers2/gymcrewbuddies-web commit 3d4656ec284d303fe83343baefcab41b17f183e6 (Set a workout's time: start the timer or enter the times of one done earlier) on 2026-12-27 11:32 PST.
