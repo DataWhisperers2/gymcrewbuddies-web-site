@@ -1,1 +1,1 @@
-Built from DataWhisperers2/gymcrewbuddies-web commit 2fa4573a15d03b7087dd11be36fd27c9518140bb (Merge main (set a workout's time) into exercise-instructions) on 2026-12-29 14:17 PST.
+Built from DataWhisperers2/gymcrewbuddies-web commit 0e0f035ddb5ce2f246e0a0254a0640d2020c4605 (A workout's length is required when you type its times) on 2026-12-29 14:27 PST.
