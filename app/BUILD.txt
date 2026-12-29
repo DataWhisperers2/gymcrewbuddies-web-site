@@ -1,1 +1,1 @@
-Built from DataWhisperers2/gymcrewbuddies-web commit 0e0f035ddb5ce2f246e0a0254a0640d2020c4605 (A workout's length is required when you type its times) on 2026-12-29 14:27 PST.
+Built from DataWhisperers2/gymcrewbuddies-web commit a6d93837afb9180b01031faf9a77d543f0560a8b (Add exercise shows which exercises have "How to do it") on 2026-12-29 14:41 PST.
